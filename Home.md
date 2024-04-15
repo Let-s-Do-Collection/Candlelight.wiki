@@ -9,7 +9,7 @@ Hey and welcome to the Let's Do: Candlelight Wiki.
 ### First of all
 Thank you for downloading and playing Candlelight! ❤️
 
-Here you can find some answers to the most frequently asked questions and a plain guideline. Keep in mind, that Brewery is still fairly new and I'm working a lot and hard on them. I'm constantly doing bugfixes, implementing new features, and trying to make it more user-friendly. 
+Here you can find some answers to the most frequently asked questions and a plain guideline. Keep in mind, that Candlelight is still fairly new and I'm working a lot and hard on them. I'm constantly doing bugfixes, implementing new features, and trying to make it more user-friendly. 
 
 ### Special Thanks to
 
