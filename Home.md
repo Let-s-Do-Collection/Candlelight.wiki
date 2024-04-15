@@ -16,7 +16,7 @@ Here you can find some answers to the most frequently asked questions and a plai
 
 |               | Role                                                           |
 |---------------|----------------------------------------------------------------|
-| **YOU**       | For downloading and playing Brewery                            |
+| **YOU**       | For downloading and playing Candlelight                            |
 | MissLilitu    | For constant support, guideline and art decisions              |
 | BaumeisterJo  | For Development and Contributing                               |
 | Cristelknight | For Development and Contributing                               |
