@@ -56,6 +56,7 @@ The Completionist Banner is awarded to all players who have crafted all differen
 
 <br>
 <br>
+<br>
 
 **Note:** To receive the respective Advancements, you need all the items in your inventory at the same time.
 
