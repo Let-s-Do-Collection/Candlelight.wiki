@@ -1,0 +1,27 @@
+<div align="center">
+  <img src="https://imgur.com/XvN4bmx.png" alt="display" width="500"/>
+</div>
+
+---
+
+Hey and welcome to the Let's Do: Brewery Wiki.
+
+### First of all
+Thank you for downloading and playing Brewery! ❤️
+
+Here you can find some answers to the most frequently asked questions and a plain guideline. Keep in mind, that Brewery is still fairly new and I'm working a lot and hard on them. I'm constantly doing bugfixes, implementing new features, and trying to make it more user-friendly. 
+
+### Special Thanks to
+
+
+|               | Role                                                           |
+|---------------|----------------------------------------------------------------|
+| **YOU**       | For downloading and playing Brewery                            |
+| MissLilitu    | For constant support, guideline and art decisions              |
+| BaumeisterJo  | For Development and Contributing                               |
+| Cristelknight | For Development and Contributing                               |
+| Ninidaj       | For supporting me and the whole Let's Do Series                |
+| Tefnya        | For contributing RU translation                                |
+| unRoman       | For contributing UK translation.                               |
+| sillymoon     | For contributing CN translation                                |
+| illistietor   | For contributing ES translation                                |
