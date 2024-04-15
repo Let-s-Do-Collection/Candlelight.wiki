@@ -10,14 +10,5 @@
 ### Items
   - [Food](items#food)
   - [Armor](items#armor)
+  - [Note Paper](items#note-paper-and-letter)
   - [Completionist-Banner](items#completionist-banner)
-### Effects
-  - [Toxic Touch](effects#toxic-touch)
-  - [Renewing Touch](effects#renewing-touch)
-  - [Protective Touch](effects#protective-touch)
-  - [Healing Touch](effects#healing-touch)
-  - [Saturated](effects#saturated-touch)
-  - [Haley](effects#haley)
-  - [Pint Charisma](effects#pint-charisma)
-  - [Partystarter](effects#partystarter)
-  - [Snow White](effects#snow-white)
