@@ -34,7 +34,7 @@ Once you've placed the ingredients needed for the respective recipe into the cor
 <img src="https://imgur.com/GsTYowe.png" alt="cooking" width="400"/>
 </div>
 
-_Villager profession_
+**Villager profession**
 
 A villager can also take profession as a Cook if they find a Cooking Pot.
 
