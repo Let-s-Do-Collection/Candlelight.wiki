@@ -1,3 +1,5 @@
+### Farm&Charm Compat
+  - [Changes between Versions](Compat#Changes)
 ### Blocks
   - [Wild Crops](blocks#wild-crops)
   - [Cooking Pot](blocks#cooking-pot)
