@@ -20,7 +20,7 @@ Can mostly be found in plains, swamp as well as taiga and forest biomes and all 
 ### Cooking Pot
 <img src="https://imgur.com/M9eE4Jw.png" alt="pot" align="left" width="50" height="50" style="margin-right:20px;">
 
-The Cooking Pot is one of your primary crafting station for making Food.
+The Cooking Pot is one of your primary crafting stations for making Food.
 
 <br>
 
@@ -43,7 +43,7 @@ A villager can also take profession as a Cook if they find a Cooking Pot.
 ### Cooking Pan
 <img src="https://imgur.com/FiXhUPS.png" alt="pot" align="left" width="50" height="50" style="margin-right:20px;">
 
-Similar to the Cooking Pot the Cooking Pan is one of your primary crafting station for making Food.
+Similar to the Cooking Pot the Cooking Pan is one of your primary crafting stations for making Food.
 
 <br>
 
@@ -99,8 +99,8 @@ Planning a wedding? Store and display collected rings.
 
 **Usage**
 
-Shift-Right-Click: Opening / Closing the Box 
-Right-Click: While holding a Ring to place / take a Ring
+* Shift-Right-Click: Opening / Closing the Box.
+* Right-Click: While holding a Ring to place / take a Ring.
 
 **Note:** You can store all rings that use the #ring tag in it.
 
