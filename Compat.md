@@ -4,7 +4,7 @@ This section is designed to clarify the differences between the two Candlelight 
 
 <br>
 
-**Please Note:** If you wan't to continue Candlelight without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
+**Please Note:** If you want to continue Candlelight without the Farm&Charm support you can do this. I'll keep updating both of them - however, the non-compat Version won't get any new features. 
 
 <br>
 
@@ -17,11 +17,11 @@ These versions require the [Let's Do] Farm&Charm mod as a dependency since it se
 
 Notable differences introduced in the Compat version include:
 
-* **Tool Rack**: The Tool Rack has been relocated to Farm&Charm.! 
+* **Tool Rack**: The Tool Rack has been relocated to Farm&Charm! 
 
 * **Tomatoes**: Will grow into tall bushes now - they can be stabilized by using Ropes from Brewery. 
 
-* **New Items, Blocks and Effects**: Various new items have been added, including a Dinner Bell, Gloche, a lot of more Food and some nice looking Armor for special occasions. 
+* **New Items, Blocks and Effects**: Various new items have been added, including a Dinner Bell, Gloche, a lot of new Food and some nice looking Armor for special occasions. 
 
 * **Reworked Recipes:** Most Food Items have a different way of processing now - use a Mincer, Oven or Cooking Pot to craft them. 
 
